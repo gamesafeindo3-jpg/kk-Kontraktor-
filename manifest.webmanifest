@@ -1,0 +1,25 @@
+{
+  "name": "KK Kalkulator Kontraktor",
+  "short_name": "KK Kontraktor",
+  "description": "Aplikasi estimasi biaya kontraktor, kebutuhan material, keuangan proyek, dan RAB.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#073b68",
+  "theme_color": "#073b68",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
